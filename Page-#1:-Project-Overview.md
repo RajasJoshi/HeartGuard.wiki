@@ -1,10 +1,13 @@
 *Project for ENG5220: Real Time Embedded Programming*
 
-**Team Number:** 4
+**Team Number:** 17
 
 **Team Members:**
 
 - Rajas Joshi (2908110J)
+- James Milsom (2922115M)
+- Sovik Ghosh(2857264G)
+- Dhrubojyoti Mookherjee (2822113M)
 
 ## 1.1 Introduction
 
@@ -26,12 +29,6 @@ The purpose of this document is to provide a comprehensive overview of the Heart
 - Identify specific requirements for real-time ECG signal acquisition and pre-processing.
 - Analyze constraints such as sampling rate, processing speed, and power considerations for an embedded system.
 - Research relevant safety regulations for medical devices.
-
-#### 2. System Design
-
-- Design system architecture emphasizing real-time programming paradigms.
-- Select hardware and software specifications, including sensors, ADCs, and the Raspberry Pi platform.
-- Develop data flow diagrams and interfaces, highlighting real-time data handling.
 
 #### 3. Implementation
 
