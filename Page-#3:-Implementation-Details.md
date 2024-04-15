@@ -145,19 +145,23 @@ cmake --build . --target package
 The frontend Heartguard application can be built using the following commands:
 
 ```shell
-cd HeartGuard/Software/Firmware/
-mkdir -p build # md build (on Windows)
-cd build
-cmake -DBUILD_SHARED_LIBS=FALSE -DCMAKE_BUILD_TYPE=Release ..
-cmake --build .
-cmake --build . --target package
+cd HeartGuard/Software/GUI/QTGUI/
+cmake .
+make
 ```
 
 ## How to run the heartguard applications
 
-Once you are done compiling the backend applicaiton, to run it, navigate to the heartguard compilation folder and run it using the commands:
+Once you are done compiling the backend application, to run it, navigate to the heartguard compilation folder and run it using the commands:
 
 ```shell
 cd HeartGuard/Software/Firmware/build/project/heartguard
 sudo./heartguard
+```
+
+To run the front end, in a separate tab navigate to the GUI compilation folder and run it using the commands:
+
+```shell
+cd HeartGuard/Software/GUI/QTGUI/
+sudo ./qwt-example
 ```
