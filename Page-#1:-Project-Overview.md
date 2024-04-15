@@ -30,27 +30,17 @@ The purpose of this document is to provide a comprehensive overview of the Heart
 - Analyze constraints such as sampling rate, processing speed, and power considerations for an embedded system.
 - Research relevant safety regulations for medical devices.
 
-#### 3. Implementation
+#### 2. Implementation
 
 - Code embedded software for signal acquisition, ensuring timing accuracy and reliable data flow.
 - Implement HRV analysis algorithms optimized for the Raspberry Pi's processing capabilities.
 - Assemble hardware components and integrate software for device functionality.
 
-#### 4. Testing
+#### 3. Testing
 
 - Unit test individual software modules with a focus on real-time performance and responsiveness.
 - Integration testing of hardware and software, emphasizing real-world signal input and output.
 - System tests under simulated conditions to validate timing accuracy, reliability, and safety.
-
-#### 5. Deployment (If applicable)
-
-- Package HeartGuard Lite in a suitable format considering portability and user interaction.
-- Test device in a limited field study, observing real-time performance in practical settings.
-
-#### 6. Maintenance and Support
-
-- Document code and hardware design for future maintenance and updates.
-- Provide support for troubleshooting and potential software optimization related to real-time performance.
 
 ---
 ---
