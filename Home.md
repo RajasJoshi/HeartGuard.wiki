@@ -13,10 +13,9 @@ HeartGuard Lite is an innovative, cost-effective, and portable solution for pers
 **This Wiki Contains:**
 
 * **Project Overview:** A detailed description of the HeartGuard Lite's goals, components, and functionality.
-* **Hardware Setup Instructions:** Step-by-step guides for assembling the hardware components.
+* **Hardware Setup:** Step-by-step guides for assembling the hardware components.
 * **Software Development Resources:**  Information on programming the Raspberry Pi, signal processing libraries, and algorithm design.
 * **Testing and Validation:**  Documentation of testing procedures and results.
-* **Troubleshooting Guide:** Tips and solutions for common issues.
 
 **Get Started:**
 
