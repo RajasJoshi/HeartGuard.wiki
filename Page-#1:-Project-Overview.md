@@ -4,10 +4,10 @@
 
 **Team Members:**
 
-- Rajas Joshi (2908110J)
-- James Milsom (2922115M)
-- Sovik Ghosh(2857264G)
-- Dhrubojyoti Mookherjee (2822113M)
+- Rajas Joshi (2908110J) [GitHub ID](https://github.com/RajasJoshi)
+- James Milsom (2922115M) [GitHub ID](https://github.com/jamiemilsom)
+- Sovik Ghosh(2857264G) [GitHub ID](https://github.com/Sovik-Ghosh)
+- Dhrubojyoti Mookherjee (2822113M) [GitHub ID](https://github.com/dhrubo2822113)
 
 ## 1.1 Introduction
 
