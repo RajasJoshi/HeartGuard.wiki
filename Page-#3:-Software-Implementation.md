@@ -32,9 +32,16 @@ Install the libgpiod-dev library:
 sudo apt install libgpiod-dev
 ```
 
+Install the QT5 development packages:
+
+```
+apt-get install qtdeclarative5-dev-tools
+apt-get install libqcustomplot-dev
+```
+
 To install the iir library, please follow the instructions mentioned in [iir1](https://github.com/berndporr/iir1)
 
-These commands will install the GCC C++ compiler, cmake, and the libgpiod-dev library, iir1 library which are required to build and run the HeartGuard Lite software.
+These commands will install the GCC C++ compiler, cmake, and the libgpiod-dev library, iir1 library and QT5 libraries which are required to build and run the HeartGuard Lite software.
 
 ### Enabling I2C on Raspberry Pi
 
@@ -104,9 +111,10 @@ cmake --build . --target package
 The frontend Heartguard application can be built using the following commands:
 
 ```shell
-cd HeartGuard/Software/GUI/QTGUI/
-cmake .
-make
+cd HeartGuard/Software/GUI/
+cmake -B build
+cd build
+cmake --build .
 ```
 
 ## How to run the heartguard applications
@@ -121,6 +129,6 @@ sudo./heartguard
 To run the front end, in a separate tab navigate to the GUI compilation folder and run it using the commands:
 
 ```shell
-cd HeartGuard/Software/GUI/QTGUI/
-sudo ./qwt-example
+cd HeartGuard/Software/GUI/
+sudo ./heartguard_lite
 ```
