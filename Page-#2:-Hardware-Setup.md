@@ -13,6 +13,17 @@ This section details the hardware components used in the HeartGuard Lite system,
   * **Breadboard**
   * **Jumper cables**
 
+## Disclaimer
+When using this product, the device MUST be completely ELECTRICALLY ISOLATED from the mains.
+This includes:
+- Not ethernet connections
+- No displays connected to the pi
+- No mains power connected to the pi
+- Only a 3A rated powerbank should be used
+
+This is to avoid any possible electrocution during the ECG reading
+
+
 **Instructions**
 
 1. **Electrode Placement:** The closer to the heart the pads are, the better the measurement. The cables are color coded to help identify proper placement as shown in the table based on Einthoven's triangle. The sensors can be placed on the forearms and leg as shown on the diagram on the left. Or they can be placed on the chest near the arms and above the right, lower abdomen (i.e. just above the right hip) as shown on the diagram on the right.
